@@ -22,13 +22,13 @@
 | Food:  | [Ful Mudammas](http://toriavey.com/images/2010/08/Ful-Mudammas.jpg), [Bamia](http://www.thekosherchannel.com/images/bamia.jpg), **Ancient cuisine:** [Eish Masri(Eish Baladi)](http://2.bp.blogspot.com/-d0mMYFvkrWc/UCpYBElkf_I/AAAAAAAAEEg/1qDQWQ4nLEU/s1600/bread.jpg)  |
 | Clothes:  | [Uraeus](http://www.rickrichards.com/egypt/mask_uraeus.gif), [crook and flail](https://thumbs.dreamstime.com/z/crook-flail-ancient-egypt-pharaohs-originally-attributes-god-osiris-became-insignia-pharaonic-authority-53391185.jpg), [Shendyt](https://shayoridutta.files.wordpress.com/2014/11/11613385_1.jpg)  |
 
-| India | Cat wears: undecided |
+| India | Cat wears: Achkan |
 | ------------- | ------------- |
 | Landmarks:  | [Taj Mahal](https://upload.wikimedia.org/wikipedia/commons/c/c8/Taj_Mahal_in_March_2004.jpg), [India Gate](https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/India_Gate_in_New_Delhi_03-2016.jpg/230px-India_Gate_in_New_Delhi_03-2016.jpg)  |
 | Food:  | [Dum aloo](https://s-media-cache-ak0.pinimg.com/736x/79/cc/87/79cc8726412c2ce545666c613d99cdff.jpg), [Puri Bhaji](http://aonestar.com/chandnichowkrestaurant%20d/images/recipe/Puri%20Bhaji.jpg), [Ghooghra](http://www.jainrasoi.com/mg/wp-content/uploads/2012/09/ghughra-290x237.jpg), [Lassi](http://1.bp.blogspot.com/-CCeugCU4RXg/TcwMDyI9KvI/AAAAAAAAO1k/JhlBpFJ_e0Y/s1600/Makhaniya+Lassi.jpg)  |
-| Clothes:  | Lehenga Choli (or Traditional clothing), Achkan/Sherwani, Jutti  |
+| Clothes:  | [Lehenga Choli (or Traditional clothing)](https://www.google.com.au/imgres?imgurl=http%3A%2F%2Fspeakingchic.files.wordpress.com%2F2010%2F11%2Fsara001.jpg&imgrefurl=http%3A%2F%2Fspeakingchic.com%2Ftag%2Flehenga%2F&docid=Y_aHoXlYPHOgfM&tbnid=3jVFk_LU7teGpM%3A&vet=10ahUKEwie1oat8KfTAhUBgbwKHQkbBaQQMwgkKAQwBA..i&w=313&h=480&bih=939&biw=1151&q=Lehenga%20Choli%20drawing&ved=0ahUKEwie1oat8KfTAhUBgbwKHQkbBaQQMwgkKAQwBA&iact=mrc&uact=8), [Achkan/Sherwani](https://www.unp.me/cache.php5?url=http://m.hindustantimes.com/rf/image_size_800x600/HT/p2/2015/10/28/Pictures/harbhajan-singh-wedding-dress-sketch_8637ec90-7d24-11e5-ba56-8cfa9414553d.jpg), [Jutti](http://juttichoo.com/wp-content/uploads/2016/11/Jutti-21-300x300.jpg)  |
 
-| Ireland | Cat wears: kilt |
+| Ireland | Cat wears: Kilt |
 | ------------- | ------------- |
 | Landmarks:  | [The Blarney Stone & Blarney Castle](http://vignette2.wikia.nocookie.net/simpsons/images/9/93/Blarney_castle_tapped_out.png/revision/latest?cb=20150727020714)  |
 | Food:  | [Limerick Ham](https://thumb7.shutterstock.com/display_pic_with_logo/123115/325561031/stock-photo-limerick-ham-preparing-a-joint-of-bacon-within-the-cuisine-of-ireland-325561031.jpg), [Farl](https://usercontent1.hubstatic.com/4745624_f520.jpg), [Barmbrack](https://realfood.tesco.com/media/images/HE-BARMBRACK-d860675e-b368-4a0d-aa34-361caea07d6a-0-472x310.jpg), [Pasties](http://www.cornishlinks.co.uk/image/recipes/largerpasties.jpg)  |
