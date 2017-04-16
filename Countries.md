@@ -1,7 +1,7 @@
 | South Korea | Cat wears: Hanbok |
 | ------------- | ------------- |
 | Landmarks:  | Namsan Tower, Gyeongbokgung  |
-| Food:  | pat bingsoo, kimbap, 부추전  |
+| Food:  | pat bingsoo, kimbap, buchujeon  |
 | Clothes:  | Hanbok (male and female), Gat (hat), Hwahyejang (shoes)  |
 
 | Japan | Cat wears: Kimono |
