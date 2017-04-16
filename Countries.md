@@ -30,8 +30,8 @@
 
 | Ireland | Cat wears: kilt |
 | ------------- | ------------- |
-| Landmarks:  | The Blarney Stone & Blarney Castle  |
-| Food:  | Limerick Ham, Farl, Barmbrack, pasties  |
-| Clothes:  |  tartan kilt, step dance dress, Tara brooch  |
+| Landmarks:  | [The Blarney Stone & Blarney Castle](http://vignette2.wikia.nocookie.net/simpsons/images/9/93/Blarney_castle_tapped_out.png/revision/latest?cb=20150727020714)  |
+| Food:  | [Limerick Ham](https://thumb7.shutterstock.com/display_pic_with_logo/123115/325561031/stock-photo-limerick-ham-preparing-a-joint-of-bacon-within-the-cuisine-of-ireland-325561031.jpg), [Farl](https://usercontent1.hubstatic.com/4745624_f520.jpg), [Barmbrack](https://realfood.tesco.com/media/images/HE-BARMBRACK-d860675e-b368-4a0d-aa34-361caea07d6a-0-472x310.jpg), [Pasties](http://www.cornishlinks.co.uk/image/recipes/largerpasties.jpg)  |
+| Clothes:  |  [Tartan Kilt](http://btckstorage.blob.core.windows.net/site8585/kilt.jpg), [Step Dance Dress](https://s-media-cache-ak0.pinimg.com/736x/2b/a1/86/2ba186d102c8da88776bae098dad514d.jpg), [Tara Brooch](https://dbsirishstudies.files.wordpress.com/2013/07/tarabrooch-1.jpg)  |
 
 
